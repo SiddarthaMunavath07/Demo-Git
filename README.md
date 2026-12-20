@@ -23,12 +23,6 @@ Student Details
 <a href="https://www.google.com/">This is a link</a>
 
 
-OCTYPE html>
-<html>
-<head>
-    <title>Coding Workshop Registration</title>
-</head>
-<body>
     <h1>Name:Siddartha</h1>
     <h2>Coding Workshop Registration Form</h2>
 
@@ -63,6 +57,5 @@ OCTYPE html>
 
     </form>
 
-</body>
-</html>
+
 

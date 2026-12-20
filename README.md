@@ -22,9 +22,10 @@ Student Details
 <p>HTML links are defined with the a tag : </p>
 <a href="https://www.google.com/">This is a link</a>
 
-
-    <h1>Name:Siddartha</h1>
-    <h2>Coding Workshop Registration Form</h2>
+<!DOCTYPE html>
+<head>	
+	<h1>Name:Siddartha</h1>
+    <h2>Coding Workshop Registration Form</h2>	
 
     <form>
         Full Name:
@@ -56,6 +57,6 @@ Student Details
         <input type="submit" value="Register">
 
     </form>
-
+</head>
 
 

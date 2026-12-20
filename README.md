@@ -29,7 +29,7 @@ OCTYPE html>
     <title>Coding Workshop Registration</title>
 </head>
 <body>
-    <h1>Name:Siddartha Roll No:2026BMC0012</h1>
+    <h1>Name:Siddartha</h1>
     <h2>Coding Workshop Registration Form</h2>
 
     <form>

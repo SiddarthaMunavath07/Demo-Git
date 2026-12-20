@@ -59,4 +59,44 @@ Student Details
     </form>
 </head>
 
+<!DOCTYPE >
+<html >
+<head>
+    Second Programme
+</head>
+<body>
+    <h1>HTML Forms</h1>
+    <h2>Name:Siddartha RollNo:2026BMC0012</h2>
 
+    <form>
+    <label for="fname">First Name</label>
+    <br>
+    <input type="text" id="fname" >
+    <br>
+    <label for="lname">Last name</label>
+    <br>
+    <input type="text" id="lname" >
+    <br>
+<input type="radio" id="Male" name="male" value="male">
+<label for="male">Male</label>
+<br>
+<input type="radio" id="female" name="female" value="female">
+<label for="female">Female</label>
+<br>
+<input type="checkbox" id="vehicle1" name="vehicle1" value="Bike">
+<label for="vehicle1"> I have a bike</label>
+<br>
+<input type="checkbox" id="vehicle2" name="vehicle2" value="Car">
+<label for="vehicle2"> I have a car</label>
+<br>
+<input type="checkbox" id="vehicle3" name="vehicle3" value="Boat">
+<label for="vehicle3"> I have a boat</label>
+<h1>The Textarea element</h1>
+<form action="/action_page.php">
+<p><label for="review">Write your Review Here</label></p>
+<textarea id="review" name="review" rows="4" cols="50"> </textarea>
+<br>
+<input type="submit" value="Submit">
+</form>
+</body>
+</html>

@@ -17,3 +17,7 @@ Student Details
 <td>CSE</td>
 </tr>
 </table>
+
+<h2>HTML Links</h2>
+<p>HTML links are defined with the a tag : </p>
+<a href="https://www.google.com/">This is a link</a>

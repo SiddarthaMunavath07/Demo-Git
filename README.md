@@ -103,7 +103,9 @@ Student Details
 <!DOCTYPE html>
 <html>
 <head>
- <title>Simple Calculator</title>
+
+	
+<title>Simple Calculator</title>
 </head>
 <body>
 <h1>Simple Calculator</h1>

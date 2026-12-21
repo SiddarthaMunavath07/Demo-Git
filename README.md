@@ -100,3 +100,46 @@ Student Details
 </form>
 </body>
 </html>
+<!DOCTYPE html>
+<html>
+<head>
+ <title>Simple Calculator</title>
+</head>
+<body>
+<h1>Simple Calculator</h1>
+<h2>Munavath Siddartha</h2>
+<h2>2026BMC0012</h2>
+<script>
+// Function for addition
+function add(a, b) {
+ return a + b;
+}
+// Function for subtraction
+function subtract(a, b) {
+ return a - b;
+}
+// Function for multiplication
+function multiply(a, b) {
+ return a*b;
+ }
+// Function for division
+function divide(a, b) {
+ return a / b;
+}
+// Read input from user
+let num1 = Number(prompt("Enter first number:"));
+let num2 = Number(prompt("Enter second number:"));
+// Display results
+document.write("First Number: " + num1 + "<br>");
+document.write("Second Number: " + num2 + "<br><br>");
+document.write("Addition: " + add(num1, num2) + "<br>");
+document.write("Subtraction: " + subtract(num1, num2) + "<br>");
+document.write("Multiplication: " + multiply(num1, num2) + "<br>");
+if (num2 != 0) {
+ document.write("Division: " + divide(num1, num2));
+} else {
+ document.write("Division: Cannot divide by zero");
+}
+</script>
+</body>
+</html>
